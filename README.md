@@ -469,15 +469,35 @@ Seeded by `npm run seed` (fictional local demo accounts; override with `DEMO_ADM
 
 ## 15. Screenshots
 
-_Capture and add screenshots of the running application here before final submission:_
+### Login Page
+Simulation notice and demo account quick-fill options (`Admin` / `Engineer`).
 
-- Login Page (with simulation notice & demo quick-fill)
-- Overview Dashboard (6 KPI cards + 4 Recharts charts)
-- Infrastructure Inventory & Server Detail Page
-- Simulated Deployments Table & Pipeline Log Modal
-- Incident Management (`AUTO` badge, assignment & resolution)
-- Centralized Logs Explorer & Detail Modal
-- Settings & RBAC Permissions Matrix
+![Login Page](docs/screenshots/login.jpg)
+
+### Overview Dashboard
+Live MongoDB-computed KPI cards (total servers, healthy/unhealthy, active incidents, deployment success rate, health score) and CPU/Memory time-series charts.
+
+![Overview Dashboard](docs/screenshots/overview.png)
+
+### Infrastructure Inventory
+Server fleet management with CPU, memory, and disk utilization bars, environment/status filters, and active notification bell alerts.
+
+![Infrastructure Inventory](docs/screenshots/infrastructure.png)
+
+### Simulated CI/CD Deployments
+Pipeline success rate summary and live deployment progression (`Pending`, `Running`, `Successful`, `Failed`).
+
+![Simulated CI/CD Deployments](docs/screenshots/deployments.png)
+
+### Incident Management
+Auto-generated (`AUTO` badge) and manual incidents with MTTR analytics (`380 min`), auto/manual counts, and CSV/JSON export controls.
+
+![Incident Management](docs/screenshots/incidents.png)
+
+### Centralized Logs Explorer
+Searchable, filterable logs with CSV/JSON export and simulated `[AUTO-INCIDENT]` and `[RECOVERY]` monitoring entries.
+
+![Centralized Logs Explorer](docs/screenshots/logs.png)
 
 ## 16. Testing & Verification Procedures
 
